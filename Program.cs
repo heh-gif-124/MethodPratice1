@@ -21,10 +21,7 @@ void mulitply()
 void divide()
 {
     result = number / number_2;
-    Console.WriteLine($"{number} / {number_2} = {result}");
+    Console.WriteLine($"{number} + {number_2} = {result}");
 }
 
 add();
-subtract();
-mulitply();
-divide();
